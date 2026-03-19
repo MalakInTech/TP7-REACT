@@ -37,6 +37,9 @@ Ce projet est une application développée avec **React.js** pour explorer :
 - `Greeting.test.js` : test unitaire
 - `Counter.test.js` : test d’intégration
 
+<img width="730" height="668" alt="Capture d&#39;écran 2026-03-19 105811" src="https://github.com/user-attachments/assets/074cd4ac-9bb2-4509-acc8-87d692894135" />
+
+
 ---
 
 ## ▶️ Exécution du projet
@@ -85,15 +88,28 @@ http://localhost:3000
 
 ### 📌 JSXDemo
 
+<img width="491" height="379" alt="Capture d&#39;écran 2026-03-19 100848" src="https://github.com/user-attachments/assets/b74e6a03-709b-4e54-a111-ed452dfdea66" />
+
+---
 
 ### 📌 HOC
-- Console affichant les props de ButtonWithLogging
+
+<img width="478" height="246" alt="Capture d&#39;écran 2026-03-19 101724" src="https://github.com/user-attachments/assets/71587e00-1320-488e-a9d9-8edf3d44c26e" />
+
+<img width="697" height="352" alt="Capture d&#39;écran 2026-03-19 101730" src="https://github.com/user-attachments/assets/a062976d-bfdb-4aaf-b6be-2def1a8a6ebe" />
+
+---
 
 ### 📌 Render Props
-- Liste des noms rendue dynamiquement par DataLoader
+
+<img width="745" height="356" alt="Capture d&#39;écran 2026-03-19 105306" src="https://github.com/user-attachments/assets/a2af78c4-0d48-4ade-bdea-01be4acd731d" />
+
+---
 
 ### 📌 Tests
-- Exécution des tests dans le terminal montrant tous les tests passés
+
+<img width="572" height="451" alt="Capture d&#39;écran 2026-03-19 104653" src="https://github.com/user-attachments/assets/c4978111-04bb-46c3-887a-841dd976ab54" />
+
 
 ---
 
