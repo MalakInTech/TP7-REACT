@@ -84,7 +84,7 @@ http://localhost:3000
 
 ---
 
-## 📸 Captures d’écran suggérées
+## 📸 Captures d’écran
 
 ### 📌 JSXDemo
 
