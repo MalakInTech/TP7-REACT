@@ -1,70 +1,102 @@
-# Getting Started with Create React App
+# TP React - JSX, HOC et Testing
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Description
 
-## Available Scripts
+Ce projet est une application développée avec **React.js** pour explorer :
 
-In the project directory, you can run:
+- Le fonctionnement de JSX et sa transformation en JavaScript pur
+- La création de composants réutilisables
+- L’utilisation de Higher-Order Components (HOC)
+- Le pattern Render Props
+- L’écriture de tests unitaires et d’intégration avec React Testing Library
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 Technologies utilisées
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React.js
+- JavaScript (ES6)
+- Node.js
+- npm
+- Jest
+- @testing-library/react
+- @testing-library/jest-dom
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📂 Structure du projet
 
-### `npm run build`
+- `App.js` : composant principal
+- `JSXDemo.js` : démonstration JSX vs JavaScript pur
+- `withLogging.js` : HOC pour logging des props
+- `Button.js` : composant bouton simple
+- `ButtonWithLogging.js` : bouton enveloppé par HOC
+- `DataLoader.js` : composant utilisant Render Props
+- `Greeting.js` : composant pour tests unitaires
+- `Counter.js` : composant pour tests d’intégration
+- `Greeting.test.js` : test unitaire
+- `Counter.test.js` : test d’intégration
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ▶️ Exécution du projet
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Installer les dépendances :
 
-### `npm run eject`
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Lancer l’application :
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Ouvrir dans le navigateur :
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+http://localhost:3000
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🧪 Fonctionnement des composants
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. JSXDemo
+- Compare **JSX** et `React.createElement()`
+- Affiche deux titres pour montrer la transformation de JSX
 
-### Code Splitting
+### 2. HOC - withLogging
+- `withLogging` affiche les props reçues dans la console
+- Exemple : `ButtonWithLogging`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 3. Render Props - DataLoader
+- Le composant reçoit une fonction `render` qui génère le JSX
+- Exemple : affichage d’une liste de noms dynamiquement
 
-### Analyzing the Bundle Size
+### 4. Tests unitaires
+- Composant `Greeting` testé pour vérifier l’affichage correct du texte
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 5. Tests d’intégration
+- Composant `Counter` testé pour vérifier l’incrémentation au clic
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📸 Captures d’écran suggérées
 
-### Advanced Configuration
+### 📌 JSXDemo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+### 📌 HOC
+- Console affichant les props de ButtonWithLogging
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 📌 Render Props
+- Liste des noms rendue dynamiquement par DataLoader
 
-### `npm run build` fails to minify
+### 📌 Tests
+- Exécution des tests dans le terminal montrant tous les tests passés
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## Auteur
+- Nom : Malak El Mallouky
+- Filliere : SIR
